@@ -1,0 +1,40 @@
+{
+  "name": "mai-ka-ladle",
+  "displayName": "Mai Ka Ladle",
+  "description": "Plays a meaw sound when you run the command",
+  "version": "0.0.1",
+  "publisher": "MaikaLadle",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/mai-ka-ladle"
+  },
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "mai-ka-ladle.playMeaw",
+        "title": "Play Meaw Sound",
+        "category": "Mai Ka Ladle"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "mai-ka-ladle.playMeaw",
+        "key": "ctrl+alt+m",
+        "mac": "cmd+alt+m"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --no-dependencies"
+  }
+}
